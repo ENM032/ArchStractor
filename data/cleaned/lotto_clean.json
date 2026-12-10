@@ -503806,5 +503806,29 @@
     "odd_count": 2,
     "even_count": 4,
     "is_powerball_even": 0
+  },
+  {
+    "day": 20993,
+    "date": "2026-12-09",
+    "year": 2026,
+    "month": 12,
+    "day_of_month": 9,
+    "day_of_week": 2,
+    "is_weekend": 0,
+    "powerball": 12,
+    "ball_1": 1,
+    "ball_2": 6,
+    "ball_3": 9,
+    "ball_4": 38,
+    "ball_5": 44,
+    "ball_6": 46,
+    "sum_main_balls": 144,
+    "mean_main_balls": 24.0,
+    "min_main_ball": 1,
+    "max_main_ball": 46,
+    "range_main_balls": 45,
+    "odd_count": 2,
+    "even_count": 4,
+    "is_powerball_even": 1
   }
 ]
