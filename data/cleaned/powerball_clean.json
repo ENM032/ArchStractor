@@ -602989,5 +602989,28 @@
     "odd_count": 3,
     "even_count": 2,
     "is_powerball_even": 1
+  },
+  {
+    "day": 26218,
+    "date": "2026-12-25",
+    "year": 2026,
+    "month": 12,
+    "day_of_month": 25,
+    "day_of_week": 4,
+    "is_weekend": 0,
+    "powerball": 7,
+    "ball_1": 27,
+    "ball_2": 30,
+    "ball_3": 33,
+    "ball_4": 36,
+    "ball_5": 48,
+    "sum_main_balls": 174,
+    "mean_main_balls": 34.8,
+    "min_main_ball": 27,
+    "max_main_ball": 48,
+    "range_main_balls": 21,
+    "odd_count": 2,
+    "even_count": 3,
+    "is_powerball_even": 0
   }
 ]
